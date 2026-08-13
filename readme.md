@@ -54,7 +54,7 @@ All datasets are stored as JSON/PHP arrays in the repository and can be reviewed
 ## Installation
 
 ```bash
-composer require roshandhungana/nepali-calendar
+composer require roshandhungana/bikram-sambat
 ```
 
 ---
@@ -139,8 +139,8 @@ echo $holiday->name; // Nepali New Year
 Calendar corrections and additional holiday data are especially welcome.
 
 ```bash
-git clone https://github.com/your-username/nepali-calendar.git
-cd nepali-calendar
+git clone https://github.com/dhunganaroshan341/bikram-sambat.git
+cd bikram-sambat
 composer install
 composer test
 ```

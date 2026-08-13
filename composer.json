@@ -1,22 +1,25 @@
 {
-  "name": "roshan-dhungana/nepali-date",
-  "description": "A Nepali calendar utility package supporting AD ↔ BS conversion, formatting, and fiscal year calculations.",
-  "type": "library",
-  "license": "MIT",
-  "require": {
-    "php": "^8.1"
-  },
-  "autoload": {
-    "psr-4": {
-      "RoshanDhungana\\NepaliDate\\": "src/"
+    "name": "roshan-dhungana/bikram-sambat",
+    "description": "Open-source Nepali calendar engine for PHP and Laravel",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "RoshanDhungana\\BikramSambat\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
     }
-  },
-  "require-dev": {
-    "phpunit/phpunit": "^10.0"
-  },
-  "extra": {
-    "laravel": {
-      "providers": []
-    }
-  }
 }

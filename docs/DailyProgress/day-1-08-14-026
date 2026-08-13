@@ -1,0 +1,313 @@
+# Nepali Calendar — Day 1 Sprint
+
+**Project:** `roshandhungana/bikram-sambat`
+**Sprint:** 15-day MVP
+**Today:** Day 1 (Foundation)
+
+---
+
+## Day 1 Goal
+
+Create a professional open-source package skeleton that can be installed via Composer and tested locally.
+
+### Success criteria
+
+By the end of today you should have:
+
+* A GitHub repository
+* A Composer package
+* PSR-4 autoloading working
+* A minimal `NepaliDate` class
+* PHPUnit configured
+* CI workflow committed
+* First release branch ready
+
+---
+
+# Progress board
+
+| Task                               | Status |
+| ---------------------------------- | ------ |
+| Create GitHub repository           | ⬜      |
+| Initialize Composer package        | ⬜      |
+| Configure PSR-4 autoloading        | ⬜      |
+| Create package directory structure | ⬜      |
+| Create `NepaliDate` stub           | ⬜      |
+| Add first unit test                | ⬜      |
+| Configure PHPUnit                  | ⬜      |
+| Configure GitHub Actions CI        | ⬜      |
+| Commit and push                    | ⬜      |
+| Create `develop` branch            | ⬜      |
+
+---
+
+# Step 1 — Create repository (15 min)
+
+Repository name:
+
+```text
+bikram-sambat
+```
+
+Description:
+
+```text
+Open-source Nepali (Bikram Sambat) calendar engine for PHP and Laravel.
+```
+
+Add:
+
+* MIT License
+* README.md
+* `.gitignore` for PHP
+
+---
+
+# Step 2 — Initialize package (15 min)
+
+Run in WSL or terminal:
+
+```bash
+mkdir bikram-sambat
+cd bikram-sambat
+
+composer init
+```
+
+Use:
+
+* Package name: `roshandhungana/bikram-sambat`
+* Type: `library`
+* License: `MIT`
+
+Install dev dependencies:
+
+```bash
+composer require --dev phpunit/phpunit:^11
+```
+
+---
+
+# Step 3 — Configure `composer.json` (10 min)
+
+Replace with:
+
+```json
+{
+  "name": "roshandhungana/bikram-sambat",
+  "description": "Open-source Nepali calendar engine for PHP and Laravel",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Roshan\\NepaliCalendar\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.0"
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}
+```
+
+Then run:
+
+```bash
+composer dump-autoload
+```
+
+---
+
+# Step 4 — Create structure (10 min)
+
+```text
+src/
+  NepaliDate.php
+
+tests/
+  NepaliDateTest.php
+
+.github/
+  workflows/
+    ci.yml
+```
+
+---
+
+# Step 5 — Minimal class (10 min)
+
+Create `src/NepaliDate.php`
+
+```php
+<?php
+
+namespace Roshan\NepaliCalendar;
+
+final class NepaliDate
+{
+    public function __construct(
+        public readonly int $year,
+        public readonly int $month,
+        public readonly int $day,
+    ) {}
+
+    public static function fromBs(int $year, int $month, int $day): self
+    {
+        return new self($year, $month, $day);
+    }
+
+    public function toBs(): string
+    {
+        return sprintf('%04d-%02d-%02d', $this->year, $this->month, $this->day);
+    }
+}
+```
+
+---
+
+# Step 6 — First test (10 min)
+
+Create `tests/NepaliDateTest.php`
+
+```php
+<?php
+
+namespace Tests;
+
+use PHPUnit\Framework\TestCase;
+use Roshan\NepaliCalendar\NepaliDate;
+
+class NepaliDateTest extends TestCase
+{
+    public function test_it_formats_bs_date(): void
+    {
+        $date = NepaliDate::fromBs(2083, 4, 26);
+
+        $this->assertSame('2083-04-26', $date->toBs());
+    }
+}
+```
+
+Run:
+
+```bash
+composer test
+```
+
+Expected:
+
+```text
+OK (1 test, 1 assertion)
+```
+
+---
+
+# Step 7 — GitHub Actions CI (10 min)
+
+Create `.github/workflows/ci.yml`
+
+```yaml
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+
+      - run: composer install --no-interaction --prefer-dist
+      - run: composer test
+```
+
+Push to GitHub and verify the Actions tab turns green.
+
+---
+
+# Step 8 — Git workflow (5 min)
+
+```bash
+git init
+git add .
+git commit -m "chore: initialize package skeleton"
+git branch -M main
+git remote add origin git@github.com:dhunganaroshan341/bikram-sambat.git
+git push -u origin main
+
+git checkout -b develop
+git push -u origin develop
+```
+
+---
+
+# End-of-day deliverables
+
+You should have:
+
+* Working Composer package
+* Passing PHPUnit test
+* Green GitHub Actions pipeline
+* Public GitHub repository
+* Clean package structure
+
+---
+
+# What NOT to do today
+
+Do **not** implement:
+
+* AD ⇄ BS conversion logic
+* Nepali digits
+* Holidays
+* Laravel helpers
+* Carbon-like API
+* Eloquent casts
+
+Today is infrastructure only.
+
+---
+
+# Tomorrow (Day 2 Preview)
+
+**Goal:** Implement the first real conversion engine.
+
+Tasks:
+
+* Add base reference date
+* Add month-length dataset
+* Implement BS → AD conversion
+* Add 20+ conversion tests
+* Validate known government calendar dates
+
+Target: `NepaliDate::fromBs(2083, 4, 26)->toAd()` returns the correct Gregorian date.
+
+---
+
+# Day 1 Reflection
+
+Answer these tonight:
+
+1. Did Composer autoload work without manual includes?
+2. Did GitHub Actions pass on the first push?
+3. Is the namespace exactly `Roshan\NepaliCalendar` everywhere?
+4. Can another developer install the package with `composer install` and run tests successfully?
+
+If all four answers are **yes**, Day 1 is complete.
