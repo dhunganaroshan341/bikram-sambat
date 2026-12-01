@@ -47,4 +47,11 @@ public function test_it_rejects_invalid_bs_date(): void
 
     NepaliDate::fromBs(2083, 1, 32);
 }
+
+public function test_it_does_not_allow_direct_instantiation(): void
+{
+    $this->expectException(\Error::class);
+
+    new NepaliDate(2083, 1, 1);
+}
 }

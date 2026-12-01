@@ -6,7 +6,7 @@ use DateTimeImmutable;
 
 final class NepaliDate
 {
-    public function __construct(
+    private function __construct(
         public readonly int $year,
         public readonly int $month,
         public readonly int $day,

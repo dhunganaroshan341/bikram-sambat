@@ -3,9 +3,9 @@
 namespace Tests;
 
 use PHPUnit\Framework\TestCase;
-use RoshanDhungana\BikramSambat\Converter;
 use RoshanDhungana\BikramSambat\Exceptions\InvalidNepaliDateException;
-
+use RoshanDhungana\BikramSambat\CalendarData;
+use RoshanDhungana\BikramSambat\Converter;
 final class ConverterTest extends TestCase
 {
     public function test_it_converts_bs_to_ad(): void
@@ -82,5 +82,44 @@ public function test_it_rejects_ad_date_outside_supported_range(): void
     $this->expectException(\InvalidArgumentException::class);
 
     Converter::toBs('2027-04-14');
+}
+
+public function test_bs_to_ad_to_bs_round_trip(): void
+{
+    foreach (CalendarData::forYear(2083)['months'] as $month) {
+        foreach ($month['days'] as $day) {
+            $ad = Converter::toAd(
+                2083,
+                $month['month'],
+                $day['day']
+            );
+
+            $bs = Converter::toBs($ad->format('Y-m-d'));
+
+            $this->assertSame(2083, $bs['year']);
+            $this->assertSame($month['month'], $bs['month']);
+            $this->assertSame($day['day'], $bs['day']);
+        }
+    }
+}
+
+public function test_ad_to_bs_to_ad_round_trip(): void
+{
+    foreach (CalendarData::forYear(2083)['months'] as $month) {
+        foreach ($month['days'] as $day) {
+            $bs = Converter::toBs($day['ad_date']);
+
+            $ad = Converter::toAd(
+                $bs['year'],
+                $bs['month'],
+                $bs['day']
+            );
+
+            $this->assertSame(
+                $day['ad_date'],
+                $ad->format('Y-m-d')
+            );
+        }
+    }
 }
 }
