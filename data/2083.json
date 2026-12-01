@@ -1,0 +1,2385 @@
+{
+  "year": 2083,
+  "start_ad": "2026-04-14",
+  "end_ad": "2027-04-13",
+  "months": [
+    {
+      "month": 1,
+      "name": "Baisakh",
+      "name_np": "बैशाख",
+      "total_days": 31,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2026-04-14",
+          "weekday": "Tuesday",
+          "events": [
+            "Nepali New Year / Biska Jatra / Mesh Sankranti"
+          ]
+        },
+        {
+          "day": 2,
+          "ad_date": "2026-04-15",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2026-04-16",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2026-04-17",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2026-04-18",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2026-04-19",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2026-04-20",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2026-04-21",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2026-04-22",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2026-04-23",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2026-04-24",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2026-04-25",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2026-04-26",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2026-04-27",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2026-04-28",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2026-04-29",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2026-04-30",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2026-05-01",
+          "weekday": "Friday",
+          "events": [
+            "Buddha Jayanti / Ubhauli Parwa / International Labour Day"
+          ]
+        },
+        {
+          "day": 19,
+          "ad_date": "2026-05-02",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2026-05-03",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2026-05-04",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2026-05-05",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2026-05-06",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2026-05-07",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2026-05-08",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2026-05-09",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2026-05-10",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2026-05-11",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2026-05-12",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2026-05-13",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 31,
+          "ad_date": "2026-05-14",
+          "weekday": "Thursday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "name": "Jestha",
+      "name_np": "जेष्ठ",
+      "total_days": 31,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2026-05-15",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2026-05-16",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2026-05-17",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2026-05-18",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2026-05-19",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2026-05-20",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2026-05-21",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2026-05-22",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2026-05-23",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2026-05-24",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2026-05-25",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2026-05-26",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2026-05-27",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2026-05-28",
+          "weekday": "Thursday",
+          "events": [
+            "Bakar Eid / Pradosh Vrata"
+          ]
+        },
+        {
+          "day": 15,
+          "ad_date": "2026-05-29",
+          "weekday": "Friday",
+          "events": [
+            "Republic Day / International Everest Day"
+          ]
+        },
+        {
+          "day": 16,
+          "ad_date": "2026-05-30",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2026-05-31",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2026-06-01",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2026-06-02",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2026-06-03",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2026-06-04",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2026-06-05",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2026-06-06",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2026-06-07",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2026-06-08",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2026-06-09",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2026-06-10",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2026-06-11",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2026-06-12",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2026-06-13",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 31,
+          "ad_date": "2026-06-14",
+          "weekday": "Sunday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "name": "Ashadh",
+      "name_np": "असार",
+      "total_days": 32,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2026-06-15",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2026-06-16",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2026-06-17",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2026-06-18",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2026-06-19",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2026-06-20",
+          "weekday": "Saturday",
+          "events": [
+            "Bhoto Jatra / Sithi Nakha / Kumar Sasthi"
+          ]
+        },
+        {
+          "day": 7,
+          "ad_date": "2026-06-21",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2026-06-22",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2026-06-23",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2026-06-24",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2026-06-25",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2026-06-26",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2026-06-27",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2026-06-28",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2026-06-29",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2026-06-30",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2026-07-01",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2026-07-02",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2026-07-03",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2026-07-04",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2026-07-05",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2026-07-06",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2026-07-07",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2026-07-08",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2026-07-09",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2026-07-10",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2026-07-11",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2026-07-12",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2026-07-13",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2026-07-14",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 31,
+          "ad_date": "2026-07-15",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 32,
+          "ad_date": "2026-07-16",
+          "weekday": "Thursday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "name": "Shrawan",
+      "name_np": "श्रावण",
+      "total_days": 31,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2026-07-17",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2026-07-18",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2026-07-19",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2026-07-20",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2026-07-21",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2026-07-22",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2026-07-23",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2026-07-24",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2026-07-25",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2026-07-26",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2026-07-27",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2026-07-28",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2026-07-29",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2026-07-30",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2026-07-31",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2026-08-01",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2026-08-02",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2026-08-03",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2026-08-04",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2026-08-05",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2026-08-06",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2026-08-07",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2026-08-08",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2026-08-09",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2026-08-10",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2026-08-11",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2026-08-12",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2026-08-13",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2026-08-14",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2026-08-15",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 31,
+          "ad_date": "2026-08-16",
+          "weekday": "Sunday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "name": "Bhadra",
+      "name_np": "भाद्र",
+      "total_days": 31,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2026-08-17",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2026-08-18",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2026-08-19",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2026-08-20",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2026-08-21",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2026-08-22",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2026-08-23",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2026-08-24",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2026-08-25",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2026-08-26",
+          "weekday": "Wednesday",
+          "events": [
+            "Prophet Muhammad Jayanti (Muslim community)"
+          ]
+        },
+        {
+          "day": 11,
+          "ad_date": "2026-08-27",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2026-08-28",
+          "weekday": "Friday",
+          "events": [
+            "Janai Purnima / Raksha Bandhan / Kwati Khane Din"
+          ]
+        },
+        {
+          "day": 13,
+          "ad_date": "2026-08-29",
+          "weekday": "Saturday",
+          "events": [
+            "Gai Jatra"
+          ]
+        },
+        {
+          "day": 14,
+          "ad_date": "2026-08-30",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2026-08-31",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2026-09-01",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2026-09-02",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2026-09-03",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2026-09-04",
+          "weekday": "Friday",
+          "events": [
+            "Krishna Janmashtami"
+          ]
+        },
+        {
+          "day": 20,
+          "ad_date": "2026-09-05",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2026-09-06",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2026-09-07",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2026-09-08",
+          "weekday": "Tuesday",
+          "events": [
+            "Gen-Z Sahid Diwas"
+          ]
+        },
+        {
+          "day": 24,
+          "ad_date": "2026-09-09",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2026-09-10",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2026-09-11",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2026-09-12",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2026-09-13",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2026-09-14",
+          "weekday": "Monday",
+          "events": [
+            "Haritalika Teej / Rashtriya Bal Diwas"
+          ]
+        },
+        {
+          "day": 30,
+          "ad_date": "2026-09-15",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 31,
+          "ad_date": "2026-09-16",
+          "weekday": "Wednesday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "name": "Ashwin",
+      "name_np": "असोज",
+      "total_days": 31,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2026-09-17",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2026-09-18",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2026-09-19",
+          "weekday": "Saturday",
+          "events": [
+            "Sambidhan Diwas (Constitution Day)"
+          ]
+        },
+        {
+          "day": 4,
+          "ad_date": "2026-09-20",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2026-09-21",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2026-09-22",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2026-09-23",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2026-09-24",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2026-09-25",
+          "weekday": "Friday",
+          "events": [
+            "Indra Jatra"
+          ]
+        },
+        {
+          "day": 10,
+          "ad_date": "2026-09-26",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2026-09-27",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2026-09-28",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2026-09-29",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2026-09-30",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2026-10-01",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2026-10-02",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2026-10-03",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2026-10-04",
+          "weekday": "Sunday",
+          "events": [
+            "Jitiya Parva"
+          ]
+        },
+        {
+          "day": 19,
+          "ad_date": "2026-10-05",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2026-10-06",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2026-10-07",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2026-10-08",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2026-10-09",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2026-10-10",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2026-10-11",
+          "weekday": "Sunday",
+          "events": [
+            "Ghatasthapana / Navaratri begins"
+          ]
+        },
+        {
+          "day": 26,
+          "ad_date": "2026-10-12",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2026-10-13",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2026-10-14",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2026-10-15",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2026-10-16",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 31,
+          "ad_date": "2026-10-17",
+          "weekday": "Saturday",
+          "events": [
+            "Fulpati / Dashain holiday"
+          ]
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "name": "Kartik",
+      "name_np": "कार्तिक",
+      "total_days": 30,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2026-10-18",
+          "weekday": "Sunday",
+          "events": [
+            "Maha Ashtami"
+          ]
+        },
+        {
+          "day": 2,
+          "ad_date": "2026-10-19",
+          "weekday": "Monday",
+          "events": [
+            "Dashain holiday"
+          ]
+        },
+        {
+          "day": 3,
+          "ad_date": "2026-10-20",
+          "weekday": "Tuesday",
+          "events": [
+            "Maha Nawami"
+          ]
+        },
+        {
+          "day": 4,
+          "ad_date": "2026-10-21",
+          "weekday": "Wednesday",
+          "events": [
+            "Bijaya Dashami"
+          ]
+        },
+        {
+          "day": 5,
+          "ad_date": "2026-10-22",
+          "weekday": "Thursday",
+          "events": [
+            "Papankusha Ekadashi"
+          ]
+        },
+        {
+          "day": 6,
+          "ad_date": "2026-10-23",
+          "weekday": "Friday",
+          "events": [
+            "Dashain holiday"
+          ]
+        },
+        {
+          "day": 7,
+          "ad_date": "2026-10-24",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2026-10-25",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2026-10-26",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2026-10-27",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2026-10-28",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2026-10-29",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2026-10-30",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2026-10-31",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2026-11-01",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2026-11-02",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2026-11-03",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2026-11-04",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2026-11-05",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2026-11-06",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2026-11-07",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2026-11-08",
+          "weekday": "Sunday",
+          "events": [
+            "Laxmi Puja / Kukur Tihar"
+          ]
+        },
+        {
+          "day": 23,
+          "ad_date": "2026-11-09",
+          "weekday": "Monday",
+          "events": [
+            "Gai Puja / Tihar holiday"
+          ]
+        },
+        {
+          "day": 24,
+          "ad_date": "2026-11-10",
+          "weekday": "Tuesday",
+          "events": [
+            "Govardhan Puja / Mha Puja / Nepal Sambat 1147 begins"
+          ]
+        },
+        {
+          "day": 25,
+          "ad_date": "2026-11-11",
+          "weekday": "Wednesday",
+          "events": [
+            "Bhai Tika"
+          ]
+        },
+        {
+          "day": 26,
+          "ad_date": "2026-11-12",
+          "weekday": "Thursday",
+          "events": [
+            "Tihar holiday"
+          ]
+        },
+        {
+          "day": 27,
+          "ad_date": "2026-11-13",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2026-11-14",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2026-11-15",
+          "weekday": "Sunday",
+          "events": [
+            "Chhath Parva"
+          ]
+        },
+        {
+          "day": 30,
+          "ad_date": "2026-11-16",
+          "weekday": "Monday",
+          "events": [
+            "Chhath Parva concludes"
+          ]
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "name": "Mangsir",
+      "name_np": "मंसिर",
+      "total_days": 29,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2026-11-17",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2026-11-18",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2026-11-19",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2026-11-20",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2026-11-21",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2026-11-22",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2026-11-23",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2026-11-24",
+          "weekday": "Tuesday",
+          "events": [
+            "Guru Nanak Jayanti / Sakimana Punhi"
+          ]
+        },
+        {
+          "day": 9,
+          "ad_date": "2026-11-25",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2026-11-26",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2026-11-27",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2026-11-28",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2026-11-29",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2026-11-30",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2026-12-01",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2026-12-02",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2026-12-03",
+          "weekday": "Thursday",
+          "events": [
+            "International Day of Disabled Persons"
+          ]
+        },
+        {
+          "day": 18,
+          "ad_date": "2026-12-04",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2026-12-05",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2026-12-06",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2026-12-07",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2026-12-08",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2026-12-09",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2026-12-10",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2026-12-11",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2026-12-12",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2026-12-13",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2026-12-14",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2026-12-15",
+          "weekday": "Tuesday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "name": "Poush",
+      "name_np": "पुष",
+      "total_days": 30,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2026-12-16",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2026-12-17",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2026-12-18",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2026-12-19",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2026-12-20",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2026-12-21",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2026-12-22",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2026-12-23",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2026-12-24",
+          "weekday": "Thursday",
+          "events": [
+            "Udhauli Parva / Yomari Punhi"
+          ]
+        },
+        {
+          "day": 10,
+          "ad_date": "2026-12-25",
+          "weekday": "Friday",
+          "events": [
+            "Christmas Day"
+          ]
+        },
+        {
+          "day": 11,
+          "ad_date": "2026-12-26",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2026-12-27",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2026-12-28",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2026-12-29",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2026-12-30",
+          "weekday": "Wednesday",
+          "events": [
+            "Tamu Lhosar / Lekhnath Jayanti"
+          ]
+        },
+        {
+          "day": 16,
+          "ad_date": "2026-12-31",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-01-01",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-01-02",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-01-03",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-01-04",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-01-05",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-01-06",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-01-07",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-01-08",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-01-09",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-01-10",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-01-11",
+          "weekday": "Monday",
+          "events": [
+            "Prithvi Jayanti / National Unity Day"
+          ]
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-01-12",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-01-13",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2027-01-14",
+          "weekday": "Thursday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "name": "Magh",
+      "name_np": "माघ",
+      "total_days": 29,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-01-15",
+          "weekday": "Friday",
+          "events": [
+            "Maghe Sankranti"
+          ]
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-01-16",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-01-17",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-01-18",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-01-19",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-01-20",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-01-21",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-01-22",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-01-23",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-01-24",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-01-25",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-01-26",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-01-27",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-01-28",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-01-29",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2027-01-30",
+          "weekday": "Saturday",
+          "events": [
+            "Sahid Diwas"
+          ]
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-01-31",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-02-01",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-02-02",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-02-03",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-02-04",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-02-05",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-02-06",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-02-07",
+          "weekday": "Sunday",
+          "events": [
+            "Sonam Lhosar"
+          ]
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-02-08",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-02-09",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-02-10",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-02-11",
+          "weekday": "Thursday",
+          "events": [
+            "Saraswati Puja / Basanta Panchami"
+          ]
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-02-12",
+          "weekday": "Friday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "name": "Falgun",
+      "name_np": "फागुन",
+      "total_days": 30,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-02-13",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-02-14",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-02-15",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-02-16",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-02-17",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-02-18",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-02-19",
+          "weekday": "Friday",
+          "events": [
+            "Prajatantra Diwas"
+          ]
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-02-20",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-02-21",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-02-22",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-02-23",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-02-24",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-02-25",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-02-26",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-02-27",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2027-02-28",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-03-01",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-03-02",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-03-03",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-03-04",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-03-05",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-03-06",
+          "weekday": "Saturday",
+          "events": [
+            "Maha Shivaratri / Nepali Army Day"
+          ]
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-03-07",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-03-08",
+          "weekday": "Monday",
+          "events": [
+            "International Women's Day"
+          ]
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-03-09",
+          "weekday": "Tuesday",
+          "events": [
+            "Gyalpo Lhosar"
+          ]
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-03-10",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-03-11",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-03-12",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-03-13",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2027-03-14",
+          "weekday": "Sunday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "name": "Chaitra",
+      "name_np": "चैत",
+      "total_days": 30,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-03-15",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-03-16",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-03-17",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-03-18",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-03-19",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-03-20",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-03-21",
+          "weekday": "Sunday",
+          "events": [
+            "Fagu Purnima / Holi (Hills)"
+          ]
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-03-22",
+          "weekday": "Monday",
+          "events": [
+            "Fagu Purnima (Terai)"
+          ]
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-03-23",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-03-24",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-03-25",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-03-26",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-03-27",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-03-28",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-03-29",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2027-03-30",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-03-31",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-04-01",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-04-02",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-04-03",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-04-04",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-04-05",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-04-06",
+          "weekday": "Tuesday",
+          "events": [
+            "Ghode Jatra"
+          ]
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-04-07",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-04-08",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-04-09",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-04-10",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-04-11",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-04-12",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2027-04-13",
+          "weekday": "Tuesday",
+          "events": []
+        }
+      ]
+    }
+  ]
+}

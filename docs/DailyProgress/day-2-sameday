@@ -1,0 +1,15 @@
+[ ] Decide authoritative calendar dataset
+[ ] Define supported BS range
+[ ] Define reference AD/BS date
+[ ] Create CalendarData
+[ ] Create Converter
+[ ] Create InvalidNepaliDateException
+[ ] Add BS date validation
+[ ] Implement BS → AD
+[ ] Implement AD → BS
+[ ] Add known-date tests
+[ ] Add round-trip tests
+[ ] Add boundary tests
+[ ] Run full PHPUnit suite
+[ ] Run CI
+[ ] Commit Day 2
