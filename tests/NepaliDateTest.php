@@ -22,4 +22,29 @@ final class NepaliDateTest extends TestCase
 
         $this->assertSame('2083-04-26', $date->toBs());
     }
+
+    public function test_it_creates_a_bs_date_from_ad(): void
+{
+    $date = NepaliDate::fromAd('2026-04-14');
+
+    $this->assertSame(2083, $date->year);
+    $this->assertSame(1, $date->month);
+    $this->assertSame(1, $date->day);
+}
+
+public function test_it_converts_bs_date_to_ad(): void
+{
+    $date = NepaliDate::fromBs(2083, 1, 1);
+
+    $this->assertSame('2026-04-14', $date->toAd()->format('Y-m-d'));
+}
+
+public function test_it_rejects_invalid_bs_date(): void
+{
+    $this->expectException(
+        \RoshanDhungana\BikramSambat\Exceptions\InvalidNepaliDateException::class
+    );
+
+    NepaliDate::fromBs(2083, 1, 32);
+}
 }

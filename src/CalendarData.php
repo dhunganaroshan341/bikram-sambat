@@ -38,6 +38,27 @@ final class CalendarData
             );
         }
 
-        return self::$cache[$year] = $data;
+        CalendarDataValidator::validate($data);
+
+return self::$cache[$year] = $data;return self::$cache[$year] = $data;
     }
+
+    public static function supportedYears(): array
+{
+    $files = glob(dirname(__DIR__) . '/data/*.json') ?: [];
+
+    $years = [];
+
+    foreach ($files as $file) {
+        $year = pathinfo($file, PATHINFO_FILENAME);
+
+        if (ctype_digit($year)) {
+            $years[] = (int) $year;
+        }
+    }
+
+    sort($years);
+
+    return $years;
+}
 }
