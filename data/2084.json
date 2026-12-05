@@ -1,0 +1,2521 @@
+{
+  "year": 2084,
+  "start_ad": "2027-04-14",
+  "end_ad": "2028-04-13",
+  "months": [
+    {
+      "month": 1,
+      "name": "Baisakh",
+      "name_np": "बैशाख",
+      "total_days": 31,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-04-14",
+          "weekday": "Wednesday",
+          "events": [
+            "Nepali New Year / Biska Jatra / Mesh Sankranti / Chaite Dashain"
+          ]
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-04-15",
+          "weekday": "Thursday",
+          "events": [
+            "Ram Navami"
+          ]
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-04-16",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-04-17",
+          "weekday": "Saturday",
+          "events": [
+            "Kamada Ekadashi"
+          ]
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-04-18",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-04-19",
+          "weekday": "Monday",
+          "events": [
+            "Mahavir Jayanti"
+          ]
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-04-20",
+          "weekday": "Tuesday",
+          "events": [
+            "Hanuman Jayanti / Balaju Baisdhara Jatra"
+          ]
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-04-21",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-04-22",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-04-23",
+          "weekday": "Friday",
+          "events": [
+            "Sankhu Jatra"
+          ]
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-04-24",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-04-25",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-04-26",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-04-27",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-04-28",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2027-04-29",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-04-30",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-05-01",
+          "weekday": "Saturday",
+          "events": [
+            "International Labour Day"
+          ]
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-05-02",
+          "weekday": "Sunday",
+          "events": [
+            "Baruthini Ekadashi"
+          ]
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-05-03",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-05-04",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-05-05",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-05-06",
+          "weekday": "Thursday",
+          "events": [
+            "Aama Mukh Herne Din (Mother's Day)"
+          ]
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-05-07",
+          "weekday": "Friday",
+          "events": [
+            "Rato Machhindranath Rath Yatra Begins"
+          ]
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-05-08",
+          "weekday": "Saturday",
+          "events": [
+            "Parashuram Jayanti"
+          ]
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-05-09",
+          "weekday": "Sunday",
+          "events": [
+            "Akshaya Tritiya"
+          ]
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-05-10",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-05-11",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-05-12",
+          "weekday": "Wednesday",
+          "events": [
+            "Ganga Saptami"
+          ]
+        },
+        {
+          "day": 30,
+          "ad_date": "2027-05-13",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 31,
+          "ad_date": "2027-05-14",
+          "weekday": "Friday",
+          "events": [
+            "Sita Jayanti"
+          ]
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "name": "Jestha",
+      "name_np": "जेष्ठ",
+      "total_days": 32,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-05-15",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-05-16",
+          "weekday": "Sunday",
+          "events": [
+            "Mohini Ekadashi Vrata"
+          ]
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-05-17",
+          "weekday": "Monday",
+          "events": [
+            "Bakar Eid (tentative, moon sighting)"
+          ]
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-05-18",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-05-19",
+          "weekday": "Wednesday",
+          "events": [
+            "Narasimha Jayanti"
+          ]
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-05-20",
+          "weekday": "Thursday",
+          "events": [
+            "Buddha Jayanti / Ubhauli Parwa"
+          ]
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-05-21",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-05-22",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-05-23",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-05-24",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-05-25",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-05-26",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-05-27",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-05-28",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-05-29",
+          "weekday": "Saturday",
+          "events": [
+            "Republic Day / International Everest Day"
+          ]
+        },
+        {
+          "day": 16,
+          "ad_date": "2027-05-30",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-05-31",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-06-01",
+          "weekday": "Tuesday",
+          "events": [
+            "Apara Ekadashi"
+          ]
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-06-02",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-06-03",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-06-04",
+          "weekday": "Friday",
+          "events": [
+            "Shani Jayanti"
+          ]
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-06-05",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-06-06",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-06-07",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-06-08",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-06-09",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-06-10",
+          "weekday": "Thursday",
+          "events": [
+            "Sithi Nakha"
+          ]
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-06-11",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-06-12",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2027-06-13",
+          "weekday": "Sunday",
+          "events": [
+            "Ganga Dashahara"
+          ]
+        },
+        {
+          "day": 31,
+          "ad_date": "2027-06-14",
+          "weekday": "Monday",
+          "events": [
+            "Nirjala Ekadashi"
+          ]
+        },
+        {
+          "day": 32,
+          "ad_date": "2027-06-15",
+          "weekday": "Tuesday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "name": "Ashadh",
+      "name_np": "असार",
+      "total_days": 31,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-06-16",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-06-17",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-06-18",
+          "weekday": "Friday",
+          "events": [
+            "Jya Punhi / Panauti Jatra"
+          ]
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-06-19",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-06-20",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-06-21",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-06-22",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-06-23",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-06-24",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-06-25",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-06-26",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-06-27",
+          "weekday": "Sunday",
+          "events": [
+            "Bhalabhala Ashtami"
+          ]
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-06-28",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-06-29",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-06-30",
+          "weekday": "Wednesday",
+          "events": [
+            "Yogini Ekadashi / Ropain Diwas (Dahi Chiura Day)"
+          ]
+        },
+        {
+          "day": 16,
+          "ad_date": "2027-07-01",
+          "weekday": "Thursday",
+          "events": [
+            "Pradosh Vrata"
+          ]
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-07-02",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-07-03",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-07-04",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-07-05",
+          "weekday": "Monday",
+          "events": [
+            "Jagannath Rath Yatra"
+          ]
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-07-06",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-07-07",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-07-08",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-07-09",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-07-10",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-07-11",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-07-12",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-07-13",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-07-14",
+          "weekday": "Wednesday",
+          "events": [
+            "Harishayani Ekadashi"
+          ]
+        },
+        {
+          "day": 30,
+          "ad_date": "2027-07-15",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 31,
+          "ad_date": "2027-07-16",
+          "weekday": "Friday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "name": "Shrawan",
+      "name_np": "श्रावण",
+      "total_days": 32,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-07-17",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-07-18",
+          "weekday": "Sunday",
+          "events": [
+            "Guru Purnima / Vyasa Puja"
+          ]
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-07-19",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-07-20",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-07-21",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-07-22",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-07-23",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-07-24",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-07-25",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-07-26",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-07-27",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-07-28",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-07-29",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-07-30",
+          "weekday": "Friday",
+          "events": [
+            "Kamika Ekadashi"
+          ]
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-07-31",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2027-08-01",
+          "weekday": "Sunday",
+          "events": [
+            "Gathemangal (Ghantakarna) Chahre Puja"
+          ]
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-08-02",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-08-03",
+          "weekday": "Tuesday",
+          "events": [
+            "Gumla Dharma Begins"
+          ]
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-08-04",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-08-05",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-08-06",
+          "weekday": "Friday",
+          "events": [
+            "Naga Panchami"
+          ]
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-08-07",
+          "weekday": "Saturday",
+          "events": [
+            "Kalki Jayanti"
+          ]
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-08-08",
+          "weekday": "Sunday",
+          "events": [
+            "Tulsidas Jayanti"
+          ]
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-08-09",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-08-10",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-08-11",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-08-12",
+          "weekday": "Thursday",
+          "events": [
+            "Putrada Ekadashi"
+          ]
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-08-13",
+          "weekday": "Friday",
+          "events": [
+            "Pradosh Vrata"
+          ]
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-08-14",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2027-08-15",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 31,
+          "ad_date": "2027-08-16",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 32,
+          "ad_date": "2027-08-17",
+          "weekday": "Tuesday",
+          "events": [
+            "Janai Purnima / Rakshya Bandhan"
+          ]
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "name": "Bhadra",
+      "name_np": "भाद्र",
+      "total_days": 31,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-08-18",
+          "weekday": "Wednesday",
+          "events": [
+            "Gai Jatra"
+          ]
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-08-19",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-08-20",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-08-21",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-08-22",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-08-23",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-08-24",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-08-25",
+          "weekday": "Wednesday",
+          "events": [
+            "Shree Krishna Janmashtami"
+          ]
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-08-26",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-08-27",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-08-28",
+          "weekday": "Saturday",
+          "events": [
+            "Aja Ekadashi"
+          ]
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-08-29",
+          "weekday": "Sunday",
+          "events": [
+            "Pradosh Vrata"
+          ]
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-08-30",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-08-31",
+          "weekday": "Tuesday",
+          "events": [
+            "Kushe Aunsi / Gokarna Aunsi (Buwa Mukh Herne Din)"
+          ]
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-09-01",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2027-09-02",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-09-03",
+          "weekday": "Friday",
+          "events": [
+            "Haritalika Teej"
+          ]
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-09-04",
+          "weekday": "Saturday",
+          "events": [
+            "Ganesh Chaturthi"
+          ]
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-09-05",
+          "weekday": "Sunday",
+          "events": [
+            "Rishi Panchami"
+          ]
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-09-06",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-09-07",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-09-08",
+          "weekday": "Wednesday",
+          "events": [
+            "Radha Ashtami / Mahalaxmi Vrata Begins"
+          ]
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-09-09",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-09-10",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-09-11",
+          "weekday": "Saturday",
+          "events": [
+            "Hariparivartini Ekadashi"
+          ]
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-09-12",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-09-13",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-09-14",
+          "weekday": "Tuesday",
+          "events": [
+            "Indra Jatra / Anant Chaturdashi"
+          ]
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-09-15",
+          "weekday": "Wednesday",
+          "events": [
+            "Bhadra Purnima / Sohra Shraddha Begins"
+          ]
+        },
+        {
+          "day": 30,
+          "ad_date": "2027-09-16",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 31,
+          "ad_date": "2027-09-17",
+          "weekday": "Friday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "name": "Ashwin",
+      "name_np": "आश्विन",
+      "total_days": 30,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-09-18",
+          "weekday": "Saturday",
+          "events": [
+            "Bishwakarma Puja"
+          ]
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-09-19",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-09-20",
+          "weekday": "Monday",
+          "events": [
+            "Constitution Day"
+          ]
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-09-21",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-09-22",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-09-23",
+          "weekday": "Thursday",
+          "events": [
+            "Jitiya Parwa / Mahalaxmi Vrata Ends"
+          ]
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-09-24",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-09-25",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-09-26",
+          "weekday": "Sunday",
+          "events": [
+            "Indira Ekadashi"
+          ]
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-09-27",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-09-28",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-09-29",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-09-30",
+          "weekday": "Thursday",
+          "events": [
+            "Ghatasthapana (Dashain Begins) / Aunsi Shraddha"
+          ]
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-10-01",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-10-02",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2027-10-03",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-10-04",
+          "weekday": "Monday",
+          "events": [
+            "Upang Lalita Vrata"
+          ]
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-10-05",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-10-06",
+          "weekday": "Wednesday",
+          "events": [
+            "Fulpati"
+          ]
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-10-07",
+          "weekday": "Thursday",
+          "events": [
+            "Maha Ashtami"
+          ]
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-10-08",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-10-09",
+          "weekday": "Saturday",
+          "events": [
+            "Maha Navami"
+          ]
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-10-10",
+          "weekday": "Sunday",
+          "events": [
+            "Vijaya Dashami (Dashain Tika)"
+          ]
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-10-11",
+          "weekday": "Monday",
+          "events": [
+            "Papankusha Ekadashi"
+          ]
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-10-12",
+          "weekday": "Tuesday",
+          "events": [
+            "Pradosh Vrata"
+          ]
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-10-13",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-10-14",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-10-15",
+          "weekday": "Friday",
+          "events": [
+            "Kojagrat Purnima"
+          ]
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-10-16",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2027-10-17",
+          "weekday": "Sunday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "name": "Kartik",
+      "name_np": "कार्तिक",
+      "total_days": 30,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-10-18",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-10-19",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-10-20",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-10-21",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-10-22",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-10-23",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-10-24",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-10-25",
+          "weekday": "Monday",
+          "events": [
+            "Rama Ekadashi Vrata"
+          ]
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-10-26",
+          "weekday": "Tuesday",
+          "events": [
+            "Dhanteras"
+          ]
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-10-27",
+          "weekday": "Wednesday",
+          "events": [
+            "Kag Tihar"
+          ]
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-10-28",
+          "weekday": "Thursday",
+          "events": [
+            "Kukur Tihar"
+          ]
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-10-29",
+          "weekday": "Friday",
+          "events": [
+            "Laxmi Puja / Gai Tihar"
+          ]
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-10-30",
+          "weekday": "Saturday",
+          "events": [
+            "Govardhan Puja / Mha Puja / Nepal Sambat New Year"
+          ]
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-10-31",
+          "weekday": "Sunday",
+          "events": [
+            "Bhai Tika"
+          ]
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-11-01",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2027-11-02",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-11-03",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-11-04",
+          "weekday": "Thursday",
+          "events": [
+            "Chhath Parva"
+          ]
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-11-05",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-11-06",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-11-07",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-11-08",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-11-09",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-11-10",
+          "weekday": "Wednesday",
+          "events": [
+            "Haribodhini Ekadashi / Tulsi Vivah"
+          ]
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-11-11",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-11-12",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-11-13",
+          "weekday": "Saturday",
+          "events": [
+            "Baikuntha Chaturdashi"
+          ]
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-11-14",
+          "weekday": "Sunday",
+          "events": [
+            "Kartik Purnima / Guru Nanak Jayanti"
+          ]
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-11-15",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2027-11-16",
+          "weekday": "Tuesday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "name": "Mangsir",
+      "name_np": "मंसिर",
+      "total_days": 30,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-11-17",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-11-18",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-11-19",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-11-20",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-11-21",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-11-22",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-11-23",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-11-24",
+          "weekday": "Wednesday",
+          "events": [
+            "Utpatti Ekadashi"
+          ]
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-11-25",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-11-26",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-11-27",
+          "weekday": "Saturday",
+          "events": [
+            "Bala Chaturdashi"
+          ]
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-11-28",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-11-29",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-11-30",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-12-01",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2027-12-02",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2027-12-03",
+          "weekday": "Friday",
+          "events": [
+            "Bibaha Panchami"
+          ]
+        },
+        {
+          "day": 18,
+          "ad_date": "2027-12-04",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2027-12-05",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2027-12-06",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2027-12-07",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2027-12-08",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2027-12-09",
+          "weekday": "Thursday",
+          "events": [
+            "Mokshada Ekadashi / Gita Jayanti"
+          ]
+        },
+        {
+          "day": 24,
+          "ad_date": "2027-12-10",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2027-12-11",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2027-12-12",
+          "weekday": "Sunday",
+          "events": [
+            "Dattatreya Jayanti"
+          ]
+        },
+        {
+          "day": 27,
+          "ad_date": "2027-12-13",
+          "weekday": "Monday",
+          "events": [
+            "Yomari Punhi / Udhauli Parwa"
+          ]
+        },
+        {
+          "day": 28,
+          "ad_date": "2027-12-14",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2027-12-15",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2027-12-16",
+          "weekday": "Thursday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "name": "Poush",
+      "name_np": "पौष",
+      "total_days": 29,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2027-12-17",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2027-12-18",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2027-12-19",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2027-12-20",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2027-12-21",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2027-12-22",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2027-12-23",
+          "weekday": "Thursday",
+          "events": [
+            "Saphala Ekadashi"
+          ]
+        },
+        {
+          "day": 8,
+          "ad_date": "2027-12-24",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 9,
+          "ad_date": "2027-12-25",
+          "weekday": "Saturday",
+          "events": [
+            "Christmas Day"
+          ]
+        },
+        {
+          "day": 10,
+          "ad_date": "2027-12-26",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2027-12-27",
+          "weekday": "Monday",
+          "events": [
+            "Poush Aunsi Shraddha"
+          ]
+        },
+        {
+          "day": 12,
+          "ad_date": "2027-12-28",
+          "weekday": "Tuesday",
+          "events": [
+            "Tola Lhosar"
+          ]
+        },
+        {
+          "day": 13,
+          "ad_date": "2027-12-29",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2027-12-30",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2027-12-31",
+          "weekday": "Friday",
+          "events": [
+            "Tamu Lhosar"
+          ]
+        },
+        {
+          "day": 16,
+          "ad_date": "2028-01-01",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2028-01-02",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2028-01-03",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2028-01-04",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2028-01-05",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2028-01-06",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2028-01-07",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2028-01-08",
+          "weekday": "Saturday",
+          "events": [
+            "Putrada Ekadashi"
+          ]
+        },
+        {
+          "day": 24,
+          "ad_date": "2028-01-09",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2028-01-10",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2028-01-11",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2028-01-12",
+          "weekday": "Wednesday",
+          "events": [
+            "Prithvi Jayanti / National Unity Day / Swasthani Vrata Begins"
+          ]
+        },
+        {
+          "day": 28,
+          "ad_date": "2028-01-13",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2028-01-14",
+          "weekday": "Friday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "name": "Magh",
+      "name_np": "माघ",
+      "total_days": 29,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2028-01-15",
+          "weekday": "Saturday",
+          "events": [
+            "Maghe Sankranti"
+          ]
+        },
+        {
+          "day": 2,
+          "ad_date": "2028-01-16",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2028-01-17",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2028-01-18",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2028-01-19",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2028-01-20",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2028-01-21",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2028-01-22",
+          "weekday": "Saturday",
+          "events": [
+            "Shattila Ekadashi"
+          ]
+        },
+        {
+          "day": 9,
+          "ad_date": "2028-01-23",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2028-01-24",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2028-01-25",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2028-01-26",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2028-01-27",
+          "weekday": "Thursday",
+          "events": [
+            "Sonam Lhosar"
+          ]
+        },
+        {
+          "day": 14,
+          "ad_date": "2028-01-28",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2028-01-29",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2028-01-30",
+          "weekday": "Sunday",
+          "events": [
+            "Martyrs' Day / Sankashti Chaturthi"
+          ]
+        },
+        {
+          "day": 17,
+          "ad_date": "2028-01-31",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2028-02-01",
+          "weekday": "Tuesday",
+          "events": [
+            "Saraswati Puja / Basanta Panchami"
+          ]
+        },
+        {
+          "day": 19,
+          "ad_date": "2028-02-02",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2028-02-03",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2028-02-04",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2028-02-05",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2028-02-06",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2028-02-07",
+          "weekday": "Monday",
+          "events": [
+            "Bhimsen Ekadashi"
+          ]
+        },
+        {
+          "day": 25,
+          "ad_date": "2028-02-08",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 26,
+          "ad_date": "2028-02-09",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2028-02-10",
+          "weekday": "Thursday",
+          "events": [
+            "Magh Purnima / Swasthani Vrata Ends"
+          ]
+        },
+        {
+          "day": 28,
+          "ad_date": "2028-02-11",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2028-02-12",
+          "weekday": "Saturday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "name": "Falgun",
+      "name_np": "फाल्गुन",
+      "total_days": 30,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2028-02-13",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2028-02-14",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2028-02-15",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2028-02-16",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2028-02-17",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2028-02-18",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2028-02-19",
+          "weekday": "Saturday",
+          "events": [
+            "Democracy Day"
+          ]
+        },
+        {
+          "day": 8,
+          "ad_date": "2028-02-20",
+          "weekday": "Sunday",
+          "events": [
+            "Vijaya Ekadashi"
+          ]
+        },
+        {
+          "day": 9,
+          "ad_date": "2028-02-21",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 10,
+          "ad_date": "2028-02-22",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2028-02-23",
+          "weekday": "Wednesday",
+          "events": [
+            "Maha Shivaratri"
+          ]
+        },
+        {
+          "day": 12,
+          "ad_date": "2028-02-24",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2028-02-25",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 14,
+          "ad_date": "2028-02-26",
+          "weekday": "Saturday",
+          "events": [
+            "Gyalpo Lhosar / Eid al-Fitr (tentative, moon sighting)"
+          ]
+        },
+        {
+          "day": 15,
+          "ad_date": "2028-02-27",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2028-02-28",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2028-02-29",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2028-03-01",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2028-03-02",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2028-03-03",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2028-03-04",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 22,
+          "ad_date": "2028-03-05",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 23,
+          "ad_date": "2028-03-06",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2028-03-07",
+          "weekday": "Tuesday",
+          "events": [
+            "Amalaki Ekadashi"
+          ]
+        },
+        {
+          "day": 25,
+          "ad_date": "2028-03-08",
+          "weekday": "Wednesday",
+          "events": [
+            "International Women's Day"
+          ]
+        },
+        {
+          "day": 26,
+          "ad_date": "2028-03-09",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2028-03-10",
+          "weekday": "Friday",
+          "events": [
+            "Holi (Hilly Region)"
+          ]
+        },
+        {
+          "day": 28,
+          "ad_date": "2028-03-11",
+          "weekday": "Saturday",
+          "events": [
+            "Fagu Purnima / Holi (Terai Region)"
+          ]
+        },
+        {
+          "day": 29,
+          "ad_date": "2028-03-12",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2028-03-13",
+          "weekday": "Monday",
+          "events": []
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "name": "Chaitra",
+      "name_np": "चैत्र",
+      "total_days": 31,
+      "days": [
+        {
+          "day": 1,
+          "ad_date": "2028-03-14",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 2,
+          "ad_date": "2028-03-15",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 3,
+          "ad_date": "2028-03-16",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 4,
+          "ad_date": "2028-03-17",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 5,
+          "ad_date": "2028-03-18",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 6,
+          "ad_date": "2028-03-19",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 7,
+          "ad_date": "2028-03-20",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 8,
+          "ad_date": "2028-03-21",
+          "weekday": "Tuesday",
+          "events": [
+            "Papamochani Ekadashi"
+          ]
+        },
+        {
+          "day": 9,
+          "ad_date": "2028-03-22",
+          "weekday": "Wednesday",
+          "events": [
+            "Pradosh Vrata"
+          ]
+        },
+        {
+          "day": 10,
+          "ad_date": "2028-03-23",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 11,
+          "ad_date": "2028-03-24",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 12,
+          "ad_date": "2028-03-25",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 13,
+          "ad_date": "2028-03-26",
+          "weekday": "Sunday",
+          "events": [
+            "Ghode Jatra"
+          ]
+        },
+        {
+          "day": 14,
+          "ad_date": "2028-03-27",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 15,
+          "ad_date": "2028-03-28",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 16,
+          "ad_date": "2028-03-29",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 17,
+          "ad_date": "2028-03-30",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 18,
+          "ad_date": "2028-03-31",
+          "weekday": "Friday",
+          "events": []
+        },
+        {
+          "day": 19,
+          "ad_date": "2028-04-01",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 20,
+          "ad_date": "2028-04-02",
+          "weekday": "Sunday",
+          "events": []
+        },
+        {
+          "day": 21,
+          "ad_date": "2028-04-03",
+          "weekday": "Monday",
+          "events": [
+            "Chaite Dashain"
+          ]
+        },
+        {
+          "day": 22,
+          "ad_date": "2028-04-04",
+          "weekday": "Tuesday",
+          "events": [
+            "Ram Navami"
+          ]
+        },
+        {
+          "day": 23,
+          "ad_date": "2028-04-05",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 24,
+          "ad_date": "2028-04-06",
+          "weekday": "Thursday",
+          "events": []
+        },
+        {
+          "day": 25,
+          "ad_date": "2028-04-07",
+          "weekday": "Friday",
+          "events": [
+            "Mahavir Jayanti"
+          ]
+        },
+        {
+          "day": 26,
+          "ad_date": "2028-04-08",
+          "weekday": "Saturday",
+          "events": []
+        },
+        {
+          "day": 27,
+          "ad_date": "2028-04-09",
+          "weekday": "Sunday",
+          "events": [
+            "Hanuman Jayanti"
+          ]
+        },
+        {
+          "day": 28,
+          "ad_date": "2028-04-10",
+          "weekday": "Monday",
+          "events": []
+        },
+        {
+          "day": 29,
+          "ad_date": "2028-04-11",
+          "weekday": "Tuesday",
+          "events": []
+        },
+        {
+          "day": 30,
+          "ad_date": "2028-04-12",
+          "weekday": "Wednesday",
+          "events": []
+        },
+        {
+          "day": 31,
+          "ad_date": "2028-04-13",
+          "weekday": "Thursday",
+          "events": []
+        }
+      ]
+    }
+  ]
+}
